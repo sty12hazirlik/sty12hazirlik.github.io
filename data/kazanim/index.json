@@ -1,0 +1,106 @@
+[
+ {
+  "ders": "tr",
+  "ad": "Türkçe",
+  "dosya": "tr.json",
+  "sinavlar": [
+   "TYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "mat",
+  "ad": "Matematik",
+  "dosya": "mat.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "geo",
+  "ad": "Geometri",
+  "dosya": "geo.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "fiz",
+  "ad": "Fizik",
+  "dosya": "fiz.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "kim",
+  "ad": "Kimya",
+  "dosya": "kim.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "bio",
+  "ad": "Biyoloji",
+  "dosya": "bio.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "tar",
+  "ad": "Tarih",
+  "dosya": "tar.json",
+  "sinavlar": [
+   "TYT",
+   "AYT"
+  ]
+ },
+ {
+  "ders": "cog",
+  "ad": "Coğrafya",
+  "dosya": "cog.json",
+  "sinavlar": [
+   "TYT",
+   "AYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "fel",
+  "ad": "Felsefe",
+  "dosya": "fel.json",
+  "sinavlar": [
+   "TYT",
+   "OKUL"
+  ]
+ },
+ {
+  "ders": "din",
+  "ad": "Din Kültürü ve Ahlak Bilgisi",
+  "dosya": "din.json",
+  "sinavlar": [
+   "TYT"
+  ]
+ },
+ {
+  "ders": "edb",
+  "ad": "Türk Dili ve Edebiyatı",
+  "dosya": "edb.json",
+  "sinavlar": [
+   "AYT",
+   "OKUL"
+  ]
+ }
+]

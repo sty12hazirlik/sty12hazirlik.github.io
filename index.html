@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="STY 12 Hazırlık">
+<title>STY 12 Hazırlık</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/ikon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/ogrenci.css">
+<link rel="stylesheet" href="css/hoca.css">
+</head>
+<body>
+<div id="uygulama"><div class="acilis" role="status">STY 12 Hazırlık açılıyor…</div></div>
+<noscript>Bu uygulama için JavaScript açık olmalı.</noscript>
+<script>
+// Açılış yarıda kalırsa (12h-v84; ör. yeni sürüm tam o sırada devreye girince dosyalar iptal olur) sayfa bir kez
+// kendiliğinden yenilenir; bir dakika içinde yine olursa düğme çıkar. js/main.js de kullanır.
+window.acilisHatasi = function () {
+  try {
+    if (Date.now() - (Number(sessionStorage.getItem("12h-acilis")) || 0) > 60000) { sessionStorage.setItem("12h-acilis", String(Date.now())); location.reload(); return; }
+  } catch (e) { /* depolama kapalı: düğme */ }
+  document.getElementById("uygulama").innerHTML = '<div class="acilis" role="alert"><p>Uygulama açılamadı. İnternetini kontrol edip yeniden dene.</p><button class="btn" type="button" onclick="location.reload()">Yeniden dene</button></div>';
+};
+</script>
+<script type="module" src="js/main.js" onerror="acilisHatasi()"></script>
+</body>
+</html>
